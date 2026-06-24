@@ -138,9 +138,10 @@ class RestaurantBillManager:
             print("Đã xóa thành công")
         elif comfirm=="n":
             print("Hủy xóa")
+            return
         else:
             print("Không hợp lệ")
-        
+            return
 
 def main():
     manager=RestaurantBillManager()
